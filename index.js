@@ -66,23 +66,13 @@ app.get('/create', async (req, res) => {
     }
 
     try {
-        // Déduire la durée de l'abonnement à partir du prix
-        let abonnementDuree = null;
-        if (prix === 100) {
-            abonnementDuree = '1mois';
-        } else if (prix === 3700) {
-            abonnementDuree = '6mois';
-        } else if (prix === 7200) {
-            abonnementDuree = '1an';
-        }
-
-        // Référence au document utilisateur
+       
         const userDocRef = doc(db, "Users", clientId);
 
         // Mise à jour des données abonnement
         await updateDoc(userDocRef, {
             abonnementDate: abondate,
-            abonnementDuree: abonnementDuree,
+            abonnementDuree: prix,
             certifie: true
         });
 
@@ -126,7 +116,7 @@ app.get('/create', async (req, res) => {
                 </head>
                 <body>
                     <header>
-                        <h1>Flouwae</h1>
+                        <h1>Même Moro</h1>
                     </header>
                     <div class="content">
                         <h1>Paiement effectué avec succès !</h1>
