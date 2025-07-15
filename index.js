@@ -70,9 +70,9 @@ app.get('/create', async (req, res) => {
         let abonnementDuree = null;
         if (prix === 100) {
             abonnementDuree = '1mois';
-        } else if (prix === 500) {
+        } else if (prix === 3700) {
             abonnementDuree = '6mois';
-        } else if (prix === 1000) {
+        } else if (prix === 7200) {
             abonnementDuree = '1an';
         }
 
