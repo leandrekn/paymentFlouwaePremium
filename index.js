@@ -73,7 +73,7 @@ app.get('/create', async (req, res) => {
         await updateDoc(userDocRef, {
             abonnementDate: abondate,
             abonnementDuree: prix,
-            certifie: true
+            premium: true
         });
 
         // Réponse HTML de succès
